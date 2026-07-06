@@ -1,6 +1,7 @@
 # EquiTour - AI Decision Intelligence Platform for Inclusive Tourism
 
-Full implementation of the platform described in `EquiTour_AI_Decision_Intelligence_Platform_Blueprint.md`, built for the Google Cloud Gen AI Academy Hackathon. This README is the single source of truth for running everything, from a cold start.
+EquiTour helps tourists discover authentic, less-crowded experiences, while giving local businesses and tourism officials the same real-time intelligence a big city would have. It analyzes visitor flow, business performance, and community sentiment across a destination to close the gap between a few busy landmarks and the equally worthwhile businesses just minutes away.
+Explore it from three perspectives below - a tourist planning a visit, a local business owner, and a tourism officer - to see how the same underlying AI supports each of their decisions.
 
 ## What's in this project
 
