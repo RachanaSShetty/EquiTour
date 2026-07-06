@@ -1,0 +1,12 @@
+review_id,business_id,rating,review_text,sentiment_score,topic_tags,posted_at
+rv_001,bz_guide_desk,4,"Knowledgeable guide, well organized group.",0.5,service,2026-06-19T09:00:18.935697+00:00
+rv_002,bz_bazaar_eatery,3,Food was fine but very crowded and slow service.,0.0,crowding|service,2026-06-28T09:00:18.935809+00:00
+rv_003,bz_souvenir_stall,4,"Good variety, prices a bit high near the temple entrance.",0.5,value,2026-06-18T09:00:18.935846+00:00
+rv_004,bz_stone_carving,5,"Incredible craftsmanship, wish more people knew about this place.",1.0,authenticity,2026-06-29T09:00:18.935854+00:00
+rv_005,bz_weavers_coop,5,"Beautiful handwoven textiles, met the artisans themselves.",1.0,authenticity,2026-06-17T09:00:18.935860+00:00
+rv_006,bz_pottery_house,4,"Lovely small workshop, easy to miss if you don't know to look.",0.5,authenticity,2026-06-30T09:00:18.935865+00:00
+rv_007,bz_millet_kitchen,5,"Best meal of the trip, wish it wasn't so hard to find.",1.0,authenticity|value,2026-06-16T09:00:18.935869+00:00
+rv_008,bz_sunita_homestay,3,Warm hosts but road noise from a nearby construction site was disruptive at night.,0.0,noise,2026-06-28T09:00:18.935873+00:00
+rv_009,bz_sunita_homestay,3,"Good breakfast, some late-night traffic noise outside the window.",0.0,noise,2026-06-20T09:00:18.935877+00:00
+rv_010,bz_ruinsview_homestay,4,"Great view of the ruins from the terrace, quiet stay.",0.5,value,2026-06-12T09:00:18.935881+00:00
+rv_011,bz_thali_house,4,"Generous portions, authentic local thali.",0.5,value|authenticity,2026-06-17T09:00:18.935885+00:00

@@ -1,0 +1,4 @@
+zone_id,name,description,centroid_lat,centroid_lng,safe_capacity,is_core_zone
+core,Hampi Monuments Core,Virupaksha Temple & Vittala Temple circuit — the primary ticketed heritage zone,15.335,76.46,3000,True
+anegundi,Anegundi Artisan Cluster,"Stone-carving and weaving village, ~5km from the core monument circuit",15.366,76.477,1200,False
+kamalapur,Kamalapur Homestay Belt,Family-run homestays and home-kitchens near the ruins,15.339,76.479,900,False

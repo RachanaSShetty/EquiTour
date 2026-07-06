@@ -1,0 +1,11 @@
+business_id,name,category,zone_id,lat,lng,listed_on_maps,is_informal_sector,onboarded_date
+bz_guide_desk,Riverside Guide Desk,guide,core,,,True,False,2025-07-09
+bz_bazaar_eatery,Bazaar Street Eatery,restaurant,core,,,True,False,2026-04-05
+bz_souvenir_stall,Heritage Souvenir Stall,vendor,core,,,True,True,2026-05-20
+bz_stone_carving,Basavaraj Stone Carvings,artisan,anegundi,,,False,True,2026-01-12
+bz_weavers_coop,Anjanadri Weavers Co-op,artisan,anegundi,,,False,True,2026-01-27
+bz_pottery_house,Tungabhadra Pottery House,artisan,anegundi,,,False,True,2026-02-07
+bz_millet_kitchen,Anegundi Millet Kitchen,restaurant,anegundi,,,True,True,2026-03-22
+bz_sunita_homestay,Sunita's Heritage Homestay,homestay,kamalapur,,,True,True,2026-04-10
+bz_ruinsview_homestay,Ruins View Homestay,homestay,kamalapur,,,True,True,2025-06-20
+bz_thali_house,Kamalapur Thali House,restaurant,kamalapur,,,True,True,2025-08-26

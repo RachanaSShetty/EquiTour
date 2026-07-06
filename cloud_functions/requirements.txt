@@ -1,0 +1,6 @@
+functions-framework==3.8.1
+cloudevents==1.11.0
+google-cloud-bigquery==3.27.0
+google-cloud-pubsub==2.27.1
+google-genai==1.2.0
+googlemaps==4.10.0
